@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sid Sriram | Music & Fan Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar">
+        <h2>SID <span>SRIRAM</span></h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Biography</a></li>
+            <li><a href="#songs">Songs</a></li>
+            <li><a href="#fanclub">Fan Club</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME PAGE -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="small-title">THE VOICE OF EMOTION</p>
+        <h1>SID <span>SRIRAM</span></h1>
+        <h3>Indian Playback Singer & Music Artist</h3>
+        <p>
+            Experience the magic of music and emotions
+            through the unforgettable voice of Sid Sriram.
+        </p>
+
+        <a href="#songs" class="btn">Explore Songs</a>
+        <a href="#fanclub" class="btn secondary">Join Fan Club</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://c.saavncdn.com/artists/Sid_Sriram_005_20240425180600_500x500.jpg"
+             alt="Sid Sriram">
+    </div>
+</section>
+
+<!-- BIOGRAPHY -->
+<section id="about" class="about">
+    <h2>ABOUT <span>SID SRIRAM</span></h2>
+
+    <div class="about-content">
+        <img src="images/sid-sriram.jpg"
+             alt="Sid Sriram portrait">
+
+        <div>
+            <h3>The Musical Journey</h3>
+
+            <p>
+                Sid Sriram is an Indian playback singer,
+                songwriter and music producer known for his
+                soulful voice and emotional singing style.
+            </p>
+
+            <p>
+                He became popular through his work in Tamil,
+                Telugu and other Indian film industries.
+                His music has touched millions of listeners.
+            </p>
+
+            <p>
+                His unique voice and musical talent have
+                made him one of the most loved singers
+                among music fans.
+            </p>
+
+            <h3>Music Languages</h3>
+            <p>Tamil | Telugu | Malayalam | Kannada | Hindi</p>
+        </div>
+    </div>
+</section>
+
+<!-- SONGS -->
+<section id="songs" class="songs">
+    <h2>MY FAVOURITE <span>SONGS</span></h2>
+    <p class="section-desc">
+        Listen to the beautiful songs of Sid Sriram.
+    </p>
+
+    <input type="text" id="searchSong"
+           placeholder="Search your favourite song...">
+
+    <div class="song-container" id="songList">
+
+        <div class="song-card">
+            <h3>01. Thalli Pogathey</h3>
+            <p>Achcham Yenbadhu Madamaiyada</p>
+            <button class="play-btn"
+                data-song="songs/thalli-pogathey.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>02. Maruvaarthai</h3>
+            <p>Enai Noki Paayum Thota</p>
+            <button class="play-btn"
+                data-song="songs/maruvaarthai.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>03. Ennodu Nee Irundhaal</h3>
+            <p>I</p>
+            <button class="play-btn"
+                data-song="songs/ennodu-nee-irundhaal.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>04. High On Love</h3>
+            <p>Pyaar Prema Kaadhal</p>
+            <button class="play-btn"
+                data-song="songs/high-on-love.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>05. Kannaana Kanney</h3>
+            <p>Viswasam</p>
+            <button class="play-btn"
+                data-song="songs/kannaana-kanney.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>06. Inkem Inkem Inkem Kaavaale</h3>
+            <p>Geetha Govindam</p>
+            <button class="play-btn"
+                data-song="songs/inkem-inkem.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>07. Adiga Adiga</h3>
+            <p>Ninnu Kori</p>
+            <button class="play-btn"
+                data-song="songs/adiga-adiga.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>08. Undiporaadhey</h3>
+            <p>Hushaaru</p>
+            <button class="play-btn"
+                data-song="songs/undiporaadhey.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>09. Samajavaragamana</h3>
+            <p>Ala Vaikunthapurramuloo</p>
+            <button class="play-btn"
+                data-song="songs/samajavaragamana.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>10. Kurumba</h3>
+            <p>Tamil Song</p>
+            <button class="play-btn"
+                data-song="songs/kurumba.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>11. Nee Singam Dhan</h3>
+            <p>Pathu Thala</p>
+            <button class="play-btn"
+                data-song="songs/nee-singam-dhan.mp3">▶ Play</button>
+        </div>
+
+        <div class="song-card">
+            <h3>12. Aradhya</h3>
+            <p>Khushi</p>
+            <button class="play-btn"
+                data-song="songs/aradhya.mp3">▶ Play</button>
+        </div>
+
+    </div>
+
+    <div class="player">
+        <p id="nowPlaying">Select a song to play</p>
+        <audio id="audioPlayer" controls></audio>
+    </div>
+</section>
+
+<!-- FAN CLUB -->
+<section id="fanclub" class="fanclub">
+    <h2>JOIN THE <span>FAN CLUB</span></h2>
+
+    <p>
+        Become a part of the Sid Sriram music fan community!
+    </p>
+
+    <form id="fanForm">
+
+        <input type="text" id="name"
+               placeholder="Enter Your Full Name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter Your Email" required>
+
+        <input type="tel" id="phone"
+               placeholder="Enter Your Phone Number"
+               pattern="[0-9]{10}" required>
+
+        <select id="favourite" required>
+            <option value="">Select Favourite Song</option>
+            <option>Thalli Pogathey</option>
+            <option>Maruvaarthai</option>
+            <option>Ennodu Nee Irundhaal</option>
+            <option>High On Love</option>
+            <option>Inkem Inkem Inkem Kaavaale</option>
+            <option>Samajavaragamana</option>
+            <option>Nee Singam Dhan</option>
+        </select>
+
+        <button type="submit" class="register-btn">
+            Register Now
+        </button>
+
+        <p id="successMessage"></p>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>SID SRIRAM</h2>
+    <p>Music is the language of the soul.</p>
+    <p>© 2026 Sid Sriram Fan Website | Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
